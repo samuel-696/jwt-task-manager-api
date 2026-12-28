@@ -1,6 +1,6 @@
 # JWT Task Manager API
 
-A RESTful Task Management API built using **FastAPI** and **PostgreSQL**, featuring JWT-based authentication, access and refresh tokens, and role-based access control (Admin/User).
+A RESTful Task Management API using **FastAPI** and **PostgreSQL**, with JWT-based authentication, access and refresh tokens, and role-based access control (Admin/User).
 
 ## Tech Stack
 
